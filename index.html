@@ -11,21 +11,134 @@
         <div class="header-top"><h1>Sonja Marinković Általános Iskola</h1></div>
         <div class="header-navigation">
             <button type="button" class="nav-btn active-btn" data-target="home-page">Kezdőoldal</button>
-            <button type="button" class="nav-btn" data-target="from-author">A szerzőről</button>
+            <button type="button" class="nav-btn" data-target="from-author">A szerzőkről</button>
             <button type="button" class="nav-btn" data-target="how-to-use">Használati útmutató</button>
         </div>
     </div>
     <div class="content">
         <section id="home-page" class="page active-page">
-            Hangszerek hangjai
+            <h2 class="titles">Hangszerek hangjai</h2>
+            <div class="content-table">
+                <div class="side-text">
+                    <div>Z<br>e<br>n<br>e</div>
+                    <div>k<br>u<br>l<br>t<br>ú<br>r<br>a</div>
+                </div>
+                <table class="instrument-table">
+                    <thead>
+                        <tr>
+                            <th>A hangszer elnevezése</th>
+                            <th>A hangszer képe</th>
+                            <th>A hangszer hangja</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Gitár</td>
+                            <td>
+                                <a href="https://hu.wikipedia.org/wiki/Git%C3%A1r">
+                                    <img src="kepek/gitar.jpg" class="instrument-pic">
+                                </a>
+                            </td>
+                            <td>
+                                <img src="kepek/hangszoro.jpg" class="speaker-icon" onmouseover="hangIndit('gitar')" onmouseout="hangMegallit('gitar')">
+                                <audio id="gitar" src="hangok/gitar.mp3"></audio>
+                                <a href="#" class="next-link" onclick="infoMegnyit('vonos'); return false;"><br>Tudj meg többet</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Hegedű</td>
+                            <td>
+                                <a href="https://hu.wikipedia.org/wiki/Heged%C5%B1">
+                                    <img src="kepek/hegedu.jpg" class="instrument-pic">
+                                </a>
+                            </td>
+                            <td>
+                                <img src="kepek/hangszoro.jpg" class="speaker-icon" onmouseover="hangIndit('hegedu')" onmouseout="hangMegallit('hegedu')">
+                                <audio id="hegedu" src="hangok/hegedu.mp3"></audio>
+                                <a href="#" class="next-link" onclick="infoMegnyit('vonos'); return false;"><br>Tudj meg többet</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Zongora</td>
+                            <td>
+                                <a href="https://hu.wikipedia.org/wiki/Zongora">
+                                    <img src="kepek/zongora.jpg" class="instrument-pic">
+                                </a>
+                            </td>
+                            <td>
+                                <img src="kepek/hangszoro.jpg" class="speaker-icon" onmouseover="hangIndit('zongora')" onmouseout="hangMegallit('zongora')">
+                                <audio id="zongora" src="hangok/zongora.mp3" ></audio>
+                                <a href="#" class="next-link" onclick="infoMegnyit('huros'); return false;"><br>Tudj meg többet</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Dob</td>
+                            <td>
+                                <a href="https://hu.wikipedia.org/wiki/Dob_(hangszer)">
+                                    <img src="kepek/dob.jpg" class="instrument-pic">
+                                </a>
+                            </td>
+                            <td>
+                                <img src="kepek/hangszoro.jpg" class="speaker-icon" onmouseover="hangIndit('dob')" onmouseout="hangMegallit('dob')">
+                                <audio id="dob" src="hangok/dob.mp3"></audio>
+                                <a href="#" class="next-link" onclick="infoMegnyit('uto'); return false;"><br>Tudj meg többet</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Cselló</td>
+                            <td>
+                                <a href="https://hu.wikipedia.org/wiki/Csell%C3%B3">
+                                    <img src="kepek/csello.jpg" class="instrument-pic"> 
+                                </a>
+                            </td>
+                            <td>
+                                <img src="kepek/hangszoro.jpg" class="speaker-icon" onmouseover="hangIndit('csello')" onmouseout="hangMegallit('csello')">
+                                <audio id="csello" src="hangok/csello.mp3"></audio>
+                                <a href="#" class="next-link" onclick="infoMegnyit('huros'); return false;"><br>Tudj meg többet</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Trombita</td>
+                            <td>
+                                <a href="https://hu.wikipedia.org/wiki/Trombita">
+                                    <img src="kepek/trombita.jpg" class="instrument-pic">
+                                </a>
+                            </td>
+                            <td>
+                                <img src="kepek/hangszoro.jpg" class="speaker-icon" onmouseover="hangIndit('trombita')" onmouseout="hangMegallit('trombita')">
+                                <audio id="trombita" src="hangok/trombita.mp3"></audio>
+                                <a href="#" class="next-link" onclick="infoMegnyit('fuvos'); return false;"><br>Tudj meg többet</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
         <section id="from-author" class="page">
-            A szerzorol
+            <h2 class="titles">A szerzőkről</h2><br/>
+            <div class="author-text">
+                <h4>Góliát Barnabás:</h4>
+                <ul>
+                    <li>Iskola: Ivan Sarić Műszaki Szakközépiskola,Subotica</li>
+                    <li>Hobbi: Programozás</li>
+                </ul>
+                <br>
+                <h4>Milkovics Szebasztián:</h4>
+                <ul>
+                    <li>Iskola: Ivan Sarić Műszaki Szakközépiskola,Subotica</li>
+                    <li>Hobbi: Programozás, elektronika</li>
+                </ul>
+            </div>
         </section>
 
         <section id="how-to-use" class="page">
-            Hasznalati utmutato
+            <h2 class="titles">Használati útmutató</h2><br>
+            <div class="how-to-use-text">
+                <label>Az oldalt, úgy kell használni, hogy a táblázatban lévő hangszóróra, visszük az egerünk kurzorját, akkor az abban a sorban lévő hangszer hangja meg fog szólalni, ha levisszük az róla az egerünk akkor abbahadja.<br></label>
+                <label>Ha a képre nyom akkor az adott hangszernek a wikipedia oldala megnyílik.<br></label>
+                <label>Ha a "Tudj meg többet"-re kattint, akkor az adott hangszernek a típusa(pl.: fúvós,húros,stb...) kinyílik egy másik böngésző ablakban.<br></label>
+            </div>
         </section>
     </div>
     <div class="footer">Copyright © "Sonja Marinković" Általános Iskola</div>

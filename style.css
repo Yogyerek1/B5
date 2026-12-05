@@ -10,14 +10,14 @@ body {
 }
 
 .header {
-    width: 100%;
+    width: auto;
 
     display: flex;
     flex-direction: column;
 }
 
 .header-top {
-    width: 100%;
+    width: auto;
     padding: 0.7rem;
     text-align: center;
 
@@ -31,7 +31,7 @@ body {
     justify-content: center;
     align-items: center;
 
-    width: 100%;
+    width: auto;
     padding: 0rem 1.5rem;
 
     background-color: #C4FEA9;
@@ -68,11 +68,83 @@ body {
 }
 
 .footer {
-    width: 100%;
+    width: auto;
     padding: 0.9rem;
 
     text-align: center;
 
     background-color: #487F2E;
     color: #FEFA99;
+}
+
+.instrument-table {
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.instrument-table th {
+    background-color: #467a2e;
+    color: white;
+    padding: 15px 20px;
+    border: 1px solid #6b8e4e;
+    font-weight: normal;
+}
+
+.instrument-table td {
+    background-color: #bdf7a8;
+    padding: 8px 25px;
+    border: 1px solid #6b8e4e;
+}
+
+.instrument-table td.nev {
+    font-size: 22px;
+    color: #1f2e18;
+}
+
+.speaker-icon {
+    width: 45px;
+    height: 45px;
+}
+
+.next-link{
+    font-size: 12px;
+}
+
+.instrument-pic {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.content-table{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-top: 2opx;
+}
+
+.side-text{
+    display: flex;
+    gap:25px;
+    text-align: center;
+    font-size: 38px;
+    line-height: 1.4;
+    color:#6b8e4e;
+}
+
+.titles{
+    text-align: center;
+    padding: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.author-text {
+    margin: 25px;
+    margin-top: 10px;
+}
+
+.how-to-use-text{
+    margin: 25px;
+    margin-top: 10px;
 }
